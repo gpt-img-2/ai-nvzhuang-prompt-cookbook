@@ -6,9 +6,9 @@
 
 如果需要查看更多效果图、同类提示词或直接生成图片，可以打开下面的入口。
 
-- 浏览完整示例：https://gptimg2.art/zh/prompts/gpt-image-2/category/womens-fashion?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
-- 查看提示词库：https://gptimg2.art/zh/prompts/ai-nvzhuang-tishici?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
-- 打开图片生成器：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+- 浏览完整示例：https://evergenai.app/zh/prompts?category=fashion-apparel&utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+- 查看提示词库：https://evergenai.app/zh/prompts?category=fashion-apparel&utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+- 打开图片生成器：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ## 常见需求
 
@@ -34,9 +34,9 @@
 
 |  |  |  |
 | --- | --- | --- |
-| [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-007/0-v2.png" alt="韩系温柔 AI 女装提示词 2" width="220" />](https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-007?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) | [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-009/0-v2.png" alt="韩系街拍风 AI 女装提示词 1" width="220" />](https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-009?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) | [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-012/0-v2.png" alt="韩系街拍风 AI 女装提示词 2" width="220" />](https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-012?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) |
-| [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-070/0-v2.png" alt="复古港风 AI 女装提示词 3" width="220" />](https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-070?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) | [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-074/0-v2.png" alt="通勤干练风女装 AI 女装提示词" width="220" />](https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-074?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) | [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-120/0-v2.png" alt="玻璃自拍纪实写真 AI 女装提示词 2" width="220" />](https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-120?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) |
-| [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-134/0-v2.png" alt="现代工作室西装穿搭 AI 女装提示词" width="220" />](https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-134?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) | [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-135/0-v2.png" alt="现代简约空间里的白裙穿搭 AI 女装提示词" width="220" />](https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-135?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) | [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-136/0-v2.png" alt="现代卧室里的米白裙写真 AI 女装提示词" width="220" />](https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-136?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) |
+| [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-007/0-v2.png" alt="韩系温柔 AI 女装提示词 2" width="220" />](https://evergenai.app/zh/prompts/ai-womens-fashion-007-bc8021?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) | [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-009/0-v2.png" alt="韩系街拍风 AI 女装提示词 1" width="220" />](https://evergenai.app/zh/prompts/ai-womens-fashion-009-12e60b?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) | [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-012/0-v2.png" alt="韩系街拍风 AI 女装提示词 2" width="220" />](https://evergenai.app/zh/prompts/ai-womens-fashion-012-87e96e?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) |
+| [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-070/0-v2.png" alt="复古港风 AI 女装提示词 3" width="220" />](https://evergenai.app/zh/prompts/ai-womens-fashion-070-834181?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) | [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-074/0-v2.png" alt="通勤干练风女装 AI 女装提示词" width="220" />](https://evergenai.app/zh/prompts/ai-womens-fashion-074-feeec2?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) | [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-120/0-v2.png" alt="玻璃自拍纪实写真 AI 女装提示词 2" width="220" />](https://evergenai.app/zh/prompts/ai-womens-fashion-120-5cac10?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) |
+| [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-134/0-v2.png" alt="现代工作室西装穿搭 AI 女装提示词" width="220" />](https://evergenai.app/zh/prompts/ai-womens-fashion-134-508106?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) | [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-135/0-v2.png" alt="现代简约空间里的白裙穿搭 AI 女装提示词" width="220" />](https://evergenai.app/zh/prompts/ai-womens-fashion-135-5d456c?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) | [<img src="https://cdn.nano-banana-2-ai.com/uploads/prompt-library/gpt-image-2/media/ai-womens-fashion/ai-womens-fashion-136/0-v2.png" alt="现代卧室里的米白裙写真 AI 女装提示词" width="220" />](https://evergenai.app/zh/prompts/ai-womens-fashion-136-262c87?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) |
 
 ## 按场景找提示词
 
@@ -93,9 +93,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-007?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-007-bc8021?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 2. 韩系街拍风 AI 女装提示词 1
 
@@ -132,9 +132,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-009?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-009-12e60b?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 3. 韩系街拍风 AI 女装提示词 2
 
@@ -171,9 +171,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-012?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-012-87e96e?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 4. 复古港风 AI 女装提示词 3
 
@@ -210,9 +210,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-070?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-070-834181?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 5. 通勤干练风女装 AI 女装提示词
 
@@ -249,9 +249,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-074?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-074-feeec2?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 6. 玻璃自拍纪实写真 AI 女装提示词 2
 
@@ -288,9 +288,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-120?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-120-5cac10?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ## 全量数据版
 
@@ -306,4 +306,4 @@
 
 ## 版权和安全
 
-提示词和文档按 CC BY 4.0 发布，使用时请注明 GPTImg2.art。请避免真实人物仿冒、未成年人性感化、受保护品牌混淆和不可授权素材。
+提示词和文档按 CC BY 4.0 发布，使用时请注明 Evergen AI（evergenai.app）。请避免真实人物仿冒、未成年人性感化、受保护品牌混淆和不可授权素材。

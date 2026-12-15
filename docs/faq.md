@@ -6,9 +6,9 @@
 
 如果你想直接测试提示词，或继续找更多同类服装案例，可以打开下面入口。
 
-- 浏览完整示例：https://gptimg2.art/zh/prompts/gpt-image-2/category/womens-fashion?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
-- 查看提示词库：https://gptimg2.art/zh/prompts/ai-nvzhuang-tishici?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
-- 打开图片生成器：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+- 浏览完整示例：https://evergenai.app/zh/prompts?category=fashion-apparel&utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+- 查看提示词库：https://evergenai.app/zh/prompts?category=fashion-apparel&utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+- 打开图片生成器：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ## AI 女装提示词怎么写？
 
@@ -44,6 +44,6 @@
 
 ## 下一步去哪里？
 
-- 继续看同类提示词：https://gptimg2.art/zh/prompts/ai-nvzhuang-tishici?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
-- 直接生成图片：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
-- 返回完整示例页：https://gptimg2.art/zh/prompts/gpt-image-2/category/womens-fashion?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+- 继续看同类提示词：https://evergenai.app/zh/prompts?category=fashion-apparel&utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+- 直接生成图片：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+- 返回完整示例页：https://evergenai.app/zh/prompts?category=fashion-apparel&utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear

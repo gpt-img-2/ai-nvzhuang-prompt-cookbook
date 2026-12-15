@@ -6,9 +6,9 @@
 
 如果你已经找到接近的场景，可以继续查看完整案例、同类提示词或直接生成图片。
 
-- 浏览完整示例：https://gptimg2.art/zh/prompts/gpt-image-2/category/womens-fashion?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
-- 查看提示词库：https://gptimg2.art/zh/prompts/ai-nvzhuang-tishici?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
-- 打开图片生成器：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+- 浏览完整示例：https://evergenai.app/zh/prompts?category=fashion-apparel&utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+- 查看提示词库：https://evergenai.app/zh/prompts?category=fashion-apparel&utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+- 打开图片生成器：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ## 常见需求
 
@@ -82,5 +82,5 @@
 
 1. 先看 [`prompts/featured-prompts.md`](../prompts/featured-prompts.md)，复制专家改写版提示词测试。
 2. 再按上面的平台或任务进入对应场景页。
-3. 要继续筛选、预览和生成图片，进入 https://gptimg2.art/zh/prompts/ai-nvzhuang-tishici?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear。
+3. 要继续筛选、预览和生成图片，进入 https://evergenai.app/zh/prompts?category=fashion-apparel&utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear。
 4. 如果需要批量整理或二次开发，再使用 [`data/prompts.zh.json`](../data/prompts.zh.json)。

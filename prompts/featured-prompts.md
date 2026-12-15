@@ -2,9 +2,9 @@
 
 这里精选 30 条最适合先测试的AI 女装提示词。每条都包含适合场景、可替换变量、避坑点和真实效果图。
 
-更多示例：https://gptimg2.art/zh/prompts/gpt-image-2/category/womens-fashion?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+更多示例：https://evergenai.app/zh/prompts?category=fashion-apparel&utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-图片生成器：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+图片生成器：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 1. 韩系温柔 AI 女装提示词 2
 
@@ -41,9 +41,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-007?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-007-bc8021?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 2. 韩系街拍风 AI 女装提示词 1
 
@@ -80,9 +80,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-009?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-009-12e60b?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 3. 韩系街拍风 AI 女装提示词 2
 
@@ -119,9 +119,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-012?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-012-87e96e?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 4. 复古港风 AI 女装提示词 3
 
@@ -158,9 +158,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-070?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-070-834181?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 5. 通勤干练风女装 AI 女装提示词
 
@@ -197,9 +197,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-074?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-074-feeec2?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 6. 玻璃自拍纪实写真 AI 女装提示词 2
 
@@ -236,9 +236,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-120?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-120-5cac10?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 7. 现代工作室西装穿搭 AI 女装提示词
 
@@ -275,9 +275,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-134?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-134-508106?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 8. 现代简约空间里的白裙穿搭 AI 女装提示词
 
@@ -314,9 +314,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-135?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-135-5d456c?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 9. 现代卧室里的米白裙写真 AI 女装提示词
 
@@ -353,9 +353,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-136?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-136-262c87?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 10. 现代客厅里的黑西装穿搭 AI 女装提示词
 
@@ -392,9 +392,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-137?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-137-9aa9a5?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 11. 复古街区里的民国旗袍大片 AI 女装提示词
 
@@ -431,9 +431,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-138?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-138-eee566?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 12. 文艺街区风 AI 女装提示词
 
@@ -470,9 +470,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-139?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-139-b3050c?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 13. 都市职场穿搭街拍大片 AI 女装提示词
 
@@ -509,9 +509,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-140?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-140-fc0327?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 14. 街头潮流穿搭大片 AI 女装提示词
 
@@ -548,9 +548,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-141?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-141-d20155?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 15. 古堡精致华丽穿搭大片 AI 女装提示词
 
@@ -587,9 +587,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-142?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-142-ded470?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 16. 未来感先锋潮流穿搭大片 AI 女装提示词
 
@@ -626,9 +626,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-144?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-144-0af195?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 17. 温馨卧室睡衣穿搭大片 AI 女装提示词
 
@@ -665,9 +665,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-146?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-146-cfd65f?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 18. 复古咖啡馆穿搭大片 AI 女装提示词
 
@@ -704,9 +704,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-148?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-148-8b9979?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 19. 时尚创意餐厅 AI 女装提示词
 
@@ -743,9 +743,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-149?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-149-46792d?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 20. 花艺工作室穿搭大片 AI 女装提示词
 
@@ -788,9 +788,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-150?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-150-036328?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 21. 手工皮具工作室复古穿搭 AI 女装提示词
 
@@ -827,9 +827,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-152?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-152-7bb906?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 22. 传统集市国风穿搭 AI 女装提示词
 
@@ -866,9 +866,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-153?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-153-35fb16?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 23. 潮流集市穿搭 AI 女装提示词
 
@@ -905,9 +905,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-155?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-155-76119b?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 24. 复古汽车穿搭大片 AI 女装提示词
 
@@ -944,9 +944,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-156?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-156-0c64bd?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 25. 都市轻轨通勤穿搭 AI 女装提示词
 
@@ -983,9 +983,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-157?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-157-01be0a?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 26. 复古火车穿搭大片 AI 女装提示词
 
@@ -1022,9 +1022,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-158?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-158-60c013?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 27. 城市天台优雅穿搭大片 AI 女装提示词
 
@@ -1061,9 +1061,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-159?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-159-db0304?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 28. 花园屋顶田园穿搭大片 AI 女装提示词
 
@@ -1100,9 +1100,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-160?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-160-175b96?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 29. 职场干练风穿搭大片 AI 女装提示词
 
@@ -1141,9 +1141,9 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-163?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-163-c3fac3?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
 ### 30. 都市潮流风穿搭大片 AI 女装提示词
 
@@ -1182,6 +1182,6 @@
 
 </details>
 
-查看完整案例：https://gptimg2.art/zh/prompts/gpt-image-2/ai-womens-fashion-167?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+查看完整案例：https://evergenai.app/zh/prompts/ai-womens-fashion-167-db37e2?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
 
-复制后在线生成：https://gptimg2.art/zh/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
+复制后在线生成：https://evergenai.app/zh/workspace/ai-image?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear
